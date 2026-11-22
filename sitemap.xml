@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://x1bv9.github.io/Taskly/</loc></url>
-  <url><loc>https://x1bv9.github.io/Taskly/tools/</loc></url>
-  <url><loc>https://x1bv9.github.io/Taskly/tools/estimate/</loc></url>
-  <url><loc>https://x1bv9.github.io/Taskly/tools/invoice/</loc></url>
-  <url><loc>https://x1bv9.github.io/Taskly/tools/profit/</loc></url>
-  <url><loc>https://x1bv9.github.io/Taskly/tools/report/</loc></url>
-  <url><loc>https://x1bv9.github.io/Taskly/tools/delivery/</loc></url>
-  <url><loc>https://x1bv9.github.io/Taskly/tools/receipt/</loc></url>
-  <url><loc>https://x1bv9.github.io/Taskly/tools/tax/</loc></url>
-  <url><loc>https://x1bv9.github.io/Taskly/tools/withholding/</loc></url>
-  <url><loc>https://x1bv9.github.io/Taskly/about/</loc></url>
-  <url><loc>https://x1bv9.github.io/Taskly/contact/</loc></url>
-  <url><loc>https://x1bv9.github.io/Taskly/privacy/</loc></url>
-  <url><loc>https://x1bv9.github.io/Taskly/terms/</loc></url>
+  <url><loc>https://x1bv9.github.io/Taskly/</loc><lastmod>2026-11-22</lastmod><priority>1.0</priority></url>
+  <url><loc>https://x1bv9.github.io/Taskly/tools/</loc><lastmod>2026-11-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://x1bv9.github.io/Taskly/tools/estimate/</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://x1bv9.github.io/Taskly/tools/invoice/</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://x1bv9.github.io/Taskly/tools/profit/</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://x1bv9.github.io/Taskly/tools/report/</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://x1bv9.github.io/Taskly/tools/delivery/</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://x1bv9.github.io/Taskly/tools/receipt/</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://x1bv9.github.io/Taskly/tools/tax/</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://x1bv9.github.io/Taskly/tools/withholding/</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://x1bv9.github.io/Taskly/about/</loc><lastmod>2026-11-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://x1bv9.github.io/Taskly/contact/</loc><lastmod>2026-11-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://x1bv9.github.io/Taskly/privacy/</loc><lastmod>2026-11-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://x1bv9.github.io/Taskly/terms/</loc><lastmod>2026-11-22</lastmod><priority>0.5</priority></url>
 </urlset>
