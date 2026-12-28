@@ -1,8 +1,8 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>利益率計算機｜粗利益・利益率の計算と販売価格の逆算｜Taskly</title><meta name="description" content="原価と販売価格から粗利益・利益率・原価率を計算できる無料ツール。目標利益率からの価格逆算、複数商品の比較、グラフ表示、CSV出力に対応。">
+<title>利益率計算機｜売価・粗利益・利益率の計算と販売価格の逆算【無料】｜Taskly</title><meta name="description" content="原価と売価（販売価格）から粗利益・利益率・原価率を計算できる無料の利益率計算機。売価計算・売上計算、目標利益率からの販売価格の逆算、複数商品の比較、CSV出力に対応。登録不要。">
 <link rel="canonical" href="https://x1bv9.github.io/Taskly/tools/profit/">
-<meta property="og:type" content="website"><meta property="og:title" content="利益率計算機｜粗利益・利益率の計算と販売価格の逆算｜Taskly"><meta property="og:description" content="原価と販売価格から粗利益・利益率・原価率を計算できる無料ツール。目標利益率からの価格逆算、複数商品の比較、グラフ表示、CSV出力に対応。"><meta property="og:url" content="https://x1bv9.github.io/Taskly/tools/profit/"><meta property="og:site_name" content="Taskly">
+<meta property="og:type" content="website"><meta property="og:title" content="利益率計算機｜売価・粗利益・利益率の計算と販売価格の逆算【無料】｜Taskly"><meta property="og:description" content="原価と売価（販売価格）から粗利益・利益率・原価率を計算できる無料の利益率計算機。売価計算・売上計算、目標利益率からの販売価格の逆算、複数商品の比較、CSV出力に対応。登録不要。"><meta property="og:url" content="https://x1bv9.github.io/Taskly/tools/profit/"><meta property="og:site_name" content="Taskly">
 <meta property="og:image" content="https://x1bv9.github.io/Taskly/assets/img/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://x1bv9.github.io/Taskly/assets/img/og-image.png">
@@ -60,9 +60,9 @@
 <table><thead><tr><th>商品名</th><th class="num">販売価格</th><th class="num">原価</th><th class="num">数量</th><th class="num">粗利益</th><th class="num">利益率</th><th></th></tr></thead><tbody id="compare-body"></tbody></table>
 <p style="font-size:13px;color:var(--muted)">比較表はブラウザに保存されます。</p></div>
 <section class="content-section"><h2>利益率計算機について</h2>
-<p>商品の原価や販売価格、手数料などから、売上・粗利益・利益率を自動計算する無料ツールです。価格設定の検討や、商品ごとの収益性比較にご利用ください。</p>
+<p>商品の原価や売価（販売価格）、手数料などから、売上・粗利益・利益率を自動計算する無料ツールです。売価計算や売上計算、価格設定の検討、商品ごとの収益性比較にご利用ください。</p>
 <h3>使い方</h3><ol><li>販売価格・原価・数量・手数料率・その他経費を入力すると、結果が即時に表示されます。</li><li>目標利益率や目標利益額を入力して「逆算する」を押すと、必要な販売価格が分かります。</li><li>「比較表に追加」で複数商品を並べて比較でき、「結果をCSV出力」で表計算ソフトに取り込めます。</li></ol>
-<h3>計算方法</h3><p>計算式は入力欄の下に常時表示しています。手数料は売上に対する割合（%）で計算し、円未満は切り捨てます。</p>
+<h3>利益率の計算式</h3><p>利益率（粗利率）の計算式は「利益率 ＝ 粗利益 ÷ 売上高 × 100」です。粗利益は「売上高 − 原価」で求めます。例えば売価1,000円・原価600円なら、粗利益400円、利益率は40%です。売価を決めたい場合は「売価 ＝ 原価 ÷（1 − 目標利益率）」で逆算できます。原価600円で利益率40%なら、売価は600 ÷ 0.6 ＝ 1,000円です。</p><p>売上に対する利益のパーセント（売上利益率）も同じ考え方で、「利益 ÷ 売上高 × 100」で計算します。当ツールでは手数料やその他経費も含めて計算でき、計算式は入力欄の下に常時表示しています。手数料は売上に対する割合（%）で計算し、円未満は切り捨てます。</p>
 <h3>利用するメリット</h3><p>電卓や表計算ソフトを開かなくても、価格変更の影響をその場で確認できます。</p>
 <h3>よくある質問</h3>
 <div class="faq-item"><button type="button" class="faq-q">利益率と原価率の違いは？<span>＋</span></button><div class="faq-a"><p>利益率は売上に対する粗利益の割合、原価率は売上に対する原価の割合です。手数料などの経費がない場合、両者の合計は100%になります。</p></div></div>
@@ -72,7 +72,7 @@
 <ul><li><strong>粗利率（売上総利益率）</strong>：粗利（売上高−売上原価）を売上高で割ったもの。商品そのものの収益力を表します</li><li><strong>営業利益率</strong>：営業利益（粗利から販売費・一般管理費を差し引いたもの）を売上高で割ったもの。事業全体の収益力を表します</li><li><strong>値入率</strong>：売価に対する値入額（売価−原価）の割合。粗利率と計算結果は同じになりますが、仕入れ時点の価格設定で使う考え方です</li></ul>
 <h3>計算例</h3>
 <p>原価600円の商品を1,000円で販売する場合、粗利は400円、粗利率は400÷1,000＝40%です。逆に「原価600円で粗利率40%にしたい」場合は、売価＝原価÷（1−0.40）＝1,000円と逆算できます。当ツールではこの逆算にも対応しています。</p>
-<h3>マークアップ率との混同に注意</h3>
+<h3>利益率計算の落とし穴（罠）</h3><p>よくある間違いが、原価に利益率をそのまま上乗せして売価を決める方法です。原価600円に「利益率40%」のつもりで40%を上乗せすると売価は840円になり、実際の利益率は（840−600）÷840＝約28.6%にしかなりません。利益率40%にしたい場合は上記の逆算式で売価1,000円とする必要があります。</p><h3>マークアップ率との混同に注意</h3>
 <p>原価に対する利益の割合（マークアップ率）は、同じ例では400÷600＝約66.7%となり、粗利率とは異なります。取引先との会話では、どちらの率を指しているか確認すると誤解を防げます。</p></section></section><section class="content-section"><h2>関連ツール</h2><p>あわせて使える無料ツールです。すべて登録不要で、データはブラウザ内にのみ保存されます。</p><div class="related-links"><a href="../estimate/index.html">見積書メーカー（無料）</a><a href="../invoice/index.html">請求書メーカー（無料）</a><a href="../delivery/index.html">納品書メーカー（無料）</a><a href="../receipt/index.html">領収書メーカー（無料）</a><a href="../tax/index.html">消費税計算機（無料）</a><a href="../withholding/index.html">源泉徴収計算機（無料）</a><a href="../report/index.html">業務報告書メーカー（無料）</a></div></section></main><footer class="site-footer"><div class="footer-inner">
 <div><strong style="color:#fff">Taskly</strong><br>面倒な事務作業を、ブラウザだけで簡単に。</div>
 <nav><a href="../../privacy/index.html">プライバシーポリシー</a>　<a href="../../terms/index.html">利用規約</a>　<a href="../../contact/index.html">お問い合わせ</a>　<a href="../../about/index.html">サービスについて</a></nav>
